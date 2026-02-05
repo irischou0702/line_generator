@@ -1,14 +1,20 @@
 {
-    "hosting": {
-        "site": "line-generator",
-        "source": ".",
-        "ignore": [
-            "firebase.json",
-            "**/.*",
-            "**/node_modules/**"
-        ],
-        "frameworksBackend": {
-            "region": "asia-east1"
-        }
-    }
+  "functions": {
+    "source": "functions"
+  },
+  "hosting": {
+    "site": "line-generator",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "function": "nextjs"
+      }
+    ]
+  }
 }
